@@ -14,7 +14,7 @@ app.use(express.json());
 
 app.use('/api/auth', authRoutes);
 app.use('/api/users', authMiddleware, userRoutes);
-app.use('/api/jobs', authMiddleware, jobRoutes);
+app.use('/api/jobs', jobRoutes);
 
 app.get('/', (req, res) => {
     res.send('Recruitment platform API is initializing...');
